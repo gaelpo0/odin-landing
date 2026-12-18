@@ -1,0 +1,83 @@
+* {
+    font-family: "Roboto", sans-serif;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: #F9FAF8;
+    margin-left: 10%;
+}
+
+.navbar {
+    display: flex;
+    width: 100%;
+    background-color: #1F2937;
+    padding: 8px;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.navbar ul {
+    display: flex;
+    margin-right: 10%;
+    gap: 12px;
+}
+
+li a {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: #bcbdbb;
+    font-size: 18px;
+}
+
+.thiswebsite {
+    display: flex;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    align-items: center;
+    padding-top: 80px;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 80px;
+    gap: 100px;
+}
+
+.thiswebsite .container {
+display: flex;
+flex-direction: column;
+gap: 10px;
+justify-content: center;
+align-items: flex-start;
+
+}
+
+.thiswebsite header {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.thiswebsite p {
+    font-size: 18px;
+    color: #bcbdbb;
+}
+
+.thiswebsite button {
+    color: #F9FAF8;
+    background-color: #3882F6;
+    font-weight: 900;
+    padding: 8px 30px;
+    border-radius: 8px;
+    border: none;
+}
+
+.this-placeholder {
+    display: flex;
+    background-color: #6D747D;
+    padding: 80px 120px;
+}
